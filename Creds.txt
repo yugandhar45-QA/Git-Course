@@ -1,2 +1,0 @@
-name : yugandhar 
-pw : yugandhar password
