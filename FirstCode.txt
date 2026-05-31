@@ -1,1 +1,9 @@
 git is the distributed version control system 
+
+
+working directory  -> staging area  -> local repo
+
+git init 
+git status 
+git commit -m "first commit"
+git log 
